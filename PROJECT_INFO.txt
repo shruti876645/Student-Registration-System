@@ -1,0 +1,4 @@
+Project: Student Registration System
+Technology: Java Swing
+Course: OOP
+Activity: CIE-2 Activity-6
